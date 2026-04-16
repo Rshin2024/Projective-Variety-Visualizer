@@ -1,0 +1,20 @@
+# Projective Variety Visualizer
+
+An interactive web app for graphing and exploring real affine and projective varieties in low dimension, with a particular focus on chart-based visualization in projective space.
+
+The goal of this project is to help users build geometric intuition for algebraic varieties by rendering real loci of polynomial equations in
+\[
+\mathbf{A}^2,\quad \mathbf{A}^3,\quad \mathbf{P}^2,\quad \mathbf{P}^3
+\]
+and making projective structure visible through affine charts, points at infinity, and singularity tools.
+
+## Motivation
+
+Algebraic geometry is often introduced through equations, definitions, and abstract constructions, but it can be difficult to develop intuition for what varieties actually look like.
+
+This project is designed to make low-dimensional algebraic geometry visually explorable. Instead of treating projective space as a black box, the app emphasizes a chart-based perspective:
+
+- affine varieties are rendered directly in ordinary coordinates,
+- projective varieties are explored through affine charts,
+- users can inspect what happens at infinity,
+- singular points and special geometric features can be highlighted.
